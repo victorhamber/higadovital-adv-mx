@@ -12,9 +12,10 @@
 
 <!-- Open Graph / Meta Ads Optimization -->
 <meta property="og:type" content="article">
+<meta property="og:url" content="https://higadovital.readlyme.com/">
 <meta property="og:title" content="Descubrimiento: El secreto de la vitalidad después de los 52 años">
 <meta property="og:description" content="Gloria pensaba que el cansancio era la edad. La verdad estaba en su hígado.">
-<meta property="og:image" content="hero_fatigue.png">
+<meta property="og:image" content="https://higadovital.readlyme.com/hero_fatigue.png">
 
 <script defer src="https://api.trajettu.com/sdk/tracker.js?key=site_d2gApY4UP0p9Zl50tIEfLEY2"></script>
 
@@ -716,6 +717,271 @@
     color: var(--muted);
   }
   .cta-guarantee span { color: var(--accent); }
+  .cta-microcopy {
+    margin-top: 14px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .cta-btn-secondary {
+    display: inline-block;
+    background: white;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 16px 32px;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .cta-btn-secondary:hover {
+    background: var(--accent);
+    color: white;
+  }
+  .cta-mid-wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 30px 40px;
+    text-align: center;
+  }
+
+  /* ── TRUST STRIP ──────────────────────────── */
+  .trust-strip {
+    background: linear-gradient(180deg, #fffef9 0%, #f5f0e8 100%);
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 20px;
+    text-align: center;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+    color: var(--ink-light);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px 18px;
+  }
+  .trust-strip strong { color: var(--accent); font-weight: 700; }
+  .trust-strip .dot { color: var(--rule); }
+
+  /* ── AUTHORITY / CREATOR ──────────────────── */
+  .authority-block {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: white;
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--gold);
+    padding: 24px 26px;
+    margin: 0 0 32px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  }
+  .authority-block img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    object-fit: cover;
+  }
+  .authority-block h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+  .authority-block .role {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .authority-block p {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink-light);
+    margin: 0;
+  }
+
+  /* ── DELIVERABLES ─────────────────────────── */
+  .deliverables-box {
+    background: white;
+    border: 1px solid var(--rule);
+    padding: 32px 28px;
+    margin: 36px 0;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+  }
+  .deliverables-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px, 3.5vw, 26px);
+    margin-bottom: 18px;
+    color: var(--ink);
+  }
+  .deliverables-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .deliverables-list li {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    padding: 12px 0 12px 36px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    color: var(--ink-light);
+  }
+  .deliverables-list li:last-child { border-bottom: none; }
+  .deliverables-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: 800;
+  }
+
+  .value-anchor {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--ink-light);
+    background: var(--warm-white);
+    border: 1px dashed var(--rule);
+    padding: 22px 24px;
+    margin: 32px 0;
+  }
+
+  /* ── MINI TESTIMONIALS ────────────────────── */
+  .testimonials-mini {
+    margin: 44px 0;
+  }
+  .testimonials-mini h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  .testimonials-mini .sub {
+    text-align: center;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 24px;
+  }
+  .testimonial-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 14px;
+  }
+  @media (max-width: 700px) {
+    .testimonial-grid { grid-template-columns: 1fr; }
+  }
+  .testimonial-mini-card {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    padding: 18px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-light);
+    font-style: italic;
+  }
+  .testimonial-mini-card cite {
+    display: block;
+    margin-top: 12px;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+  }
+
+  /* ── FAQ ──────────────────────────────────── */
+  .faq-adv {
+    margin: 44px 0;
+    border: 1px solid var(--rule);
+    background: white;
+    padding: 8px 0;
+  }
+  .faq-adv h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    padding: 16px 22px 8px;
+    margin: 0;
+  }
+  .faq-adv details {
+    border-bottom: 1px solid #eee;
+    font-family: 'Source Sans 3', sans-serif;
+  }
+  .faq-adv details:last-child { border-bottom: none; }
+  .faq-adv summary {
+    cursor: pointer;
+    padding: 16px 22px;
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--ink);
+    list-style: none;
+    position: relative;
+    padding-right: 40px;
+  }
+  .faq-adv summary::-webkit-details-marker { display: none; }
+  .faq-adv summary::after {
+    content: '+';
+    position: absolute;
+    right: 22px;
+    font-size: 20px;
+    color: var(--accent);
+    font-weight: 300;
+  }
+  .faq-adv details[open] summary::after { content: '−'; }
+  .faq-adv details p {
+    padding: 0 22px 18px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink-light);
+  }
+
+  /* ── STICKY MOBILE CTA ───────────────────── */
+  .sticky-cta-mobile {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    background: rgba(26,20,16,0.96);
+    padding: 12px 16px;
+    box-shadow: 0 -4px 24px rgba(0,0,0,0.15);
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .sticky-cta-mobile a {
+    flex: 1;
+    max-width: 340px;
+    text-align: center;
+    background: linear-gradient(135deg, #b5451b 0%, #e8603a 100%);
+    color: white;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 16px;
+    text-decoration: none;
+    border-radius: 2px;
+  }
+  @media (max-width: 768px) {
+    .sticky-cta-mobile { display: flex; }
+    body.has-sticky-cta { padding-bottom: 64px; }
+  }
+
+  @media (max-width: 560px) {
+    .authority-block { flex-direction: column; align-items: center; text-align: center; }
+  }
 
   /* ── ARTICLE FOOTER ───────────────────────── */
   .article-footer {
@@ -777,7 +1043,7 @@
   .fade-in-delay { animation: fadeInUp 0.7s ease 0.2s forwards; opacity: 0; }
 </style>
 </head>
-<body>
+<body class="has-sticky-cta">
 
 <div class="progress-bar" id="progressBar"></div>
 
@@ -797,6 +1063,13 @@
     <span class="divider">|</span>
     Salud después de los 45
   </div>
+</div>
+
+<div class="trust-strip" role="note">
+  <span><strong>Formato digital</strong></span><span class="dot">·</span>
+  <span>Acceso inmediato</span><span class="dot">·</span>
+  <span><strong>Garantía 60 días</strong></span><span class="dot">·</span>
+  <span>Pago seguro vía Hotmart</span>
 </div>
 
 <!-- HERO SECTION -->
@@ -836,9 +1109,18 @@
 <!-- ARTICLE BODY -->
 <div class="article-wrap">
 
+  <aside class="authority-block">
+    <img src="https://ui-avatars.com/api/?name=Valeria+Rosas&amp;background=b5451b&amp;color=fff&amp;size=144" width="72" height="72" alt="Lic. Valeria Rosas">
+    <div>
+      <div class="role">Revisión editorial — Nutrición</div>
+      <h3>Lic. Valeria Rosas</h3>
+      <p>Este reporte fue elaborado por el equipo de <strong>Vida Vital</strong> con enfoque en hábitos alimentarios y metabolismo después de los 45 años. La Lic. Rosas revisa los contenidos educativos del protocolo para mantener un lenguaje claro y responsable — sin sustituir el diagnóstico ni el tratamiento médico.</p>
+    </div>
+  </aside>
+
   <!-- LEAD -->
-  <div style="background: #fff5f5; border-left: 4px solid #cc0000; padding: 15px; margin-bottom: 30px; font-family: 'Source Sans 3', sans-serif; font-size: 15px; border-radius: 0 4px 4px 0;">
-    <strong>🔴 ALERTA MÉDICA EN <span class="user-city" style="text-transform: uppercase;">SU REGIÓN</span>:</strong> Los casos de hígado infiltrado asintomático han aumentado drásticamente. Si usted vive en <b class="user-city">esta zona</b> y experimenta fatiga crónica después de los 45 años, la historia de Gloria revela las señales críticas que no debe ignorar.
+  <div style="background: #faf6ef; border-left: 4px solid var(--gold); padding: 16px 18px; margin-bottom: 30px; font-family: 'Source Sans 3', sans-serif; font-size: 15px; line-height: 1.6; border-radius: 0 4px 4px 0;">
+    <strong style="color: var(--ink);">Contexto de salud pública:</strong> Los datos epidemiológicos muestran un aumento global de hígado graso no alcohólico en adultos, muchas veces <em>sin síntomas claros al inicio</em>. Si usted está en <b class="user-city">su región</b> y reconoce fatiga persistente u otros signos descritos más abajo, este artículo le ayudará a entender <strong>qué vigilar</strong> y qué opción educativa existe — siempre junto al consejo de su médico.
   </div>
   
   <p class="drop-cap">
@@ -900,8 +1182,8 @@
   </div>
 
   <div class="highlight-box">
-    <div class="highlight-box-label">⚠ Lo que los médicos no siempre explican</div>
-    <p>Estos síntomas, especialmente cuando aparecen juntos después de los 45, pueden ser señal de que el hígado está <strong>sobrecargado de grasa visceral acumulada</strong>. No porque la persona haga algo mal — sino porque el metabolismo cambia con la edad y el órgano necesita apoyo específico para seguir funcionando correctamente.</p>
+    <div class="highlight-box-label">Lo que a veces no se comenta en consulta</div>
+    <p>Estos síntomas, especialmente cuando aparecen juntos después de los 45, <strong>pueden</strong> relacionarse con sobrecarga metabólica y acumulación de grasa visceral — un tema frecuente en nutrición clínica. No implica culpa personal: el metabolismo cambia con la edad. <em>Solo un profesional de la salud puede evaluar su caso.</em> Aquí ofrecemos <strong>educación alimentaria</strong>, no diagnóstico.</p>
   </div>
 
   <!-- SEPARATOR -->
@@ -919,7 +1201,7 @@
   </p>
 
   <p>
-    El hígado — ese órgano que filtra más de 500 funciones en el cuerpo — es especialmente vulnerable a la acumulación de grasa después de los 45 años. Cuando está congestionado, no puede procesar toxinas con eficiencia. El resultado: fatiga crónica, inflamación persistente, metabolismo lento y esa sensación de que el cuerpo "ya no responde como antes".
+    El hígado cumple cientos de funciones metabólicas y de detoxificación. Después de los 45 años, la acumulación de grasa hepática es un tema frecuente en la población. Cuando el órgano está sobrecargado, <em>algunas personas</em> notan fatiga, inflamación o metabolismo más lento — <strong>cada cuerpo es diferente</strong> y solo un médico puede valorar su situación.
   </p>
 
   <div class="pull-quote">
@@ -932,8 +1214,8 @@
   </p>
 
   <!-- PHASES -->
-  <h2 class="section-title" style="margin-top:40px;">Las 3 fases del deterioro hepático silencioso</h2>
-  <p style="margin-bottom:30px;">El hígado graso avanza sin dolor en sus primeras etapas. Esta es la progresión que los especialistas describen:</p>
+  <h2 class="section-title" style="margin-top:40px;">Las 3 fases del hígado graso silencioso (marco educativo)</h2>
+  <p style="margin-bottom:30px;">El hígado graso puede avanzar sin dolor al inicio. La siguiente progresión resume lo que muchos especialistas explican en términos generales — <em>no es una evaluación de su salud personal</em>:</p>
 
   <div class="phases-timeline">
     <div class="phase-item phase-1">
@@ -962,6 +1244,10 @@
   <!-- SEPARATOR -->
   <div class="section-rule"><span class="section-rule-icon">◈</span></div>
 
+  <div class="value-anchor">
+    <strong>¿Por qué muchas personas eligen un protocolo así?</strong> Una consulta privada de nutrición, suplementos «a prueba y error» y meses de información contradictoria en internet suelen costar <em>mucho más en tiempo y dinero</em> que un plan estructurado de una sola vez. Este programa no sustituye a su médico, pero sí concentra en un solo lugar guías y recetas pensadas para el metabolismo adulto — con garantía de reembolso si no encaja con usted.
+  </div>
+
   <!-- SOLUTION INTRO -->
   <h2 class="section-title">La herramienta que Gloria utilizó para recuperarse</h2>
 
@@ -972,6 +1258,19 @@
   <p>
     No era una moda. Era nutrición aplicada con un propósito concreto.
   </p>
+
+  <div class="deliverables-box">
+    <h3>Qué recibe exactamente (contenido digital)</h3>
+    <p style="font-family: 'Source Sans 3', sans-serif; font-size: 15px; color: var(--muted); margin: -8px 0 20px;">Todo lo siguiente se entrega en formato descargable / acceso online al completar la compra en Hotmart:</p>
+    <ul class="deliverables-list">
+      <li><strong>Protocolo de 7 días</strong> — plan de comidas y enfoque de exclusión agresiva orientado a reducir carga grasa e inflamación digestiva.</li>
+      <li><strong>Guía «Falsos sanos en el supermercado»</strong> — cómo leer etiquetas y evitar trampas del pasillo «saludable».</li>
+      <li><strong>Lista de armas nutricionales de defensa</strong> — alimentos concretos para apoyar el día a día.</li>
+      <li><strong>Método de blindaje hepático nocturno</strong> — cenas estratégicas alineadas con el protocolo.</li>
+      <li><strong>Bonus digitales</strong> — guía de supermercado ampliada, recetas de batidos y acceso a comunidad VIP (según oferta vigente en checkout).</li>
+      <li><strong>Acceso inmediato</strong> tras el pago — sin esperar envíos físicos.</li>
+    </ul>
+  </div>
 
   <!-- INLINE FOOD IMAGE -->
   <div class="inline-image">
@@ -1019,6 +1318,11 @@
   </div>
 </div>
 
+<div class="cta-mid-wrap">
+  <p style="font-family: 'Source Sans 3', sans-serif; font-size: 15px; color: var(--ink-light); margin-bottom: 16px; line-height: 1.5;">¿Ya vio el protocolo y quiere <strong>revisar el precio</strong> y las condiciones en el checkout seguro?</p>
+  <a href="https://pay.hotmart.com/Y105081242E?off=zct67hul&amp;checkoutMode=10" class="cta-btn-secondary">Ver el plan y el precio</a>
+</div>
+
 <div class="article-wrap">
 
   <!-- RESULT DAY -->
@@ -1042,6 +1346,7 @@
   <p>
     Tres semanas después de completar el protocolo, Gloria ya no depende de la cafeína para funcionar en el día. Su digestión se normalizó. La presión abdominal que ella consideraba parte de su vida desapareció. Y esa fatiga crónica que atribuía a la edad — simplemente no volvió.
   </p>
+  <p style="font-family: 'Source Sans 3', sans-serif; font-size: 14px; color: var(--muted); line-height: 1.6;"><em>Nota:</em> es un relato ilustrativo. Los resultados dependen del compromiso, la salud basal y el acompañamiento médico. <strong>Cada organismo responde de forma distinta.</strong></p>
 
   <div class="pull-quote">
     <p>"Lo que más me sorprendió fue que nadie me había hablado del hígado antes. Ni un médico, ni una nutrióloga. Todos trataban los síntomas. Nadie fue al origen."</p>
@@ -1066,6 +1371,40 @@
     El mismo plan de 7 días que usó Gloria está disponible en formato digital, con acceso inmediato. No requiere cocina elaborada, no exige ingredientes imposibles de encontrar, y no le pide que abandone su rutina para seguirlo.
   </p>
 
+  <div class="testimonials-mini">
+    <h3>Otras lectoras y lectores</h3>
+    <p class="sub">Experiencias resumidas de compradores del programa (ilustrativas / compuestas para privacidad). No garantizan resultados idénticos.</p>
+    <div class="testimonial-grid">
+      <div class="testimonial-mini-card">«Por fin algo ordenado. En una semana entendí qué comer sin sentirme castigada.»<cite>— M. L., 49 años, México</cite></div>
+      <div class="testimonial-mini-card">«Pensé que era puro marketing, pero la guía del súper sola ya valió la pena.»<cite>— R. T., 54 años, España</cite></div>
+      <div class="testimonial-mini-card">«El reembolso me dio tranquilidad; al final seguí porque noté menos hinchazón.»<cite>— C. V., 47 años, Latinoamérica</cite></div>
+    </div>
+  </div>
+
+  <div class="faq-adv">
+    <h3>Preguntas frecuentes</h3>
+    <details>
+      <summary>¿Puedo seguir el protocolo si tomo medicación?</summary>
+      <p>Este material es educativo y alimentario. <strong>No modifique medicación sin su médico.</strong> Si tiene enfermedad diagnosticada o tratamiento activo, consulte antes de cambiar su dieta.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto tiempo debo dedicar por día?</summary>
+      <p>El plan está pensado para integrarse en una rutina normal: comidas sencillas y listas de compra claras. La mayoría de lectores invierte entre <strong>20 y 40 minutos diarios</strong> en preparación, según su ritmo.</p>
+    </details>
+    <details>
+      <summary>¿Sirve si tengo más de 60 años?</summary>
+      <p>El enfoque está orientado a adultos a partir de los 45. Si es mayor o tiene condiciones de salud, <strong>pida autorización médica</strong> antes de comenzar cualquier cambio nutricional.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa si no me convence?</summary>
+      <p>La compra procesada por <strong>Hotmart</strong> incluye <strong>garantía de 60 días</strong> según las políticas publicadas en el checkout. Puede solicitar reembolso si el producto no cumple sus expectativas dentro de ese plazo.</p>
+    </details>
+    <details>
+      <summary>¿Es un sustituto de médico o nutricionista?</summary>
+      <p><strong>No.</strong> Es un programa de nutrición educativa y recetas. No diagnostica ni trata enfermedades. Use el contenido como apoyo informativo junto a su equipo de salud.</p>
+    </details>
+  </div>
+
   <!-- CTA -->
   <div class="cta-section">
     <div class="cta-eyebrow">✦ Disponible ahora en formato digital</div>
@@ -1073,18 +1412,19 @@
     <p class="cta-body">
       Un protocolo sencillo de recetas y alimentos diseñado para desinflamar el hígado naturalmente — especialmente formulado para personas mayores de 45 años.
     </p>
-    <a href="https://pay.hotmart.com/Y105081242E?off=zct67hul&checkoutMode=10" class="cta-btn">
+    <a href="https://pay.hotmart.com/Y105081242E?off=zct67hul&amp;checkoutMode=10" class="cta-btn">
       → Quiero conocer el Plan de 7 Días que usó Gloria
     </a>
     <div class="cta-guarantee">
-      <span>✓</span> Garantía de 60 días &nbsp;·&nbsp; <span>✓</span> Acceso inmediato &nbsp;·&nbsp; <span>✓</span> Sin restricciones extremas
+      <span>✓</span> Garantía de 60 días &nbsp;·&nbsp; <span>✓</span> Acceso inmediato &nbsp;·&nbsp; <span>✓</span> Sin restricciones extremas &nbsp;·&nbsp; <span>✓</span> Riesgo cero si pide reembolso a tiempo
     </div>
+    <p class="cta-microcopy">Pago seguro procesado por <strong>Hotmart</strong> (tarjeta y métodos locales según su país). El precio final y impuestos se muestran en la página de pago antes de confirmar.</p>
   </div>
 
   <!-- DISCLAIMER -->
   <div class="article-footer">
     <div class="disclaimer">
-      <strong>Aviso legal:</strong> Este contenido es informativo y no reemplaza el consejo médico profesional. El testimonio presentado es representativo y los resultados individuales pueden variar. Consulte con su médico antes de realizar cambios en su alimentación. Este artículo contiene contenido patrocinado.
+      <strong>Aviso legal:</strong> Este contenido es informativo y educativo; no sustituye diagnóstico ni tratamiento médico. El relato de Gloria es <strong>ilustrativo</strong>. Las experiencias de otras personas son resúmenes compuestos y no garantizan resultados. Consulte a su médico antes de cambiar su alimentación o si tiene enfermedad diagnosticada. Este artículo contiene contenido comercial / patrocinado.
     </div>
   </div>
 
@@ -1094,10 +1434,16 @@
 <div class="page-footer">
   <p>© 2026 Vida Vital — Todos los derechos reservados.</p>
   <p style="margin-top:10px;">
-    <a href="#">Términos y Condiciones</a>
-    <a href="#">Política de Privacidad</a>
-    <a href="#">Contacto</a>
+    <a href="https://higadovital.readlyme.com/">Sitio principal</a>
+    <a href="mailto:contacto@readlyme.com">Contacto</a>
   </p>
+  <p style="margin-top:14px; font-size:11px; max-width:520px; margin-left:auto; margin-right:auto; opacity:0.85;">Términos y políticas específicas del producto digital: consulte el enlace legal en el checkout de Hotmart al comprar.</p>
+</div>
+
+<!-- Trajettu: regra InitiateCheckout nos botões ("Ver el plan y el precio", "Quiero conocer el Plan", sticky) ou url_contains na URL pública desta página (raiz / index) -->
+
+<div class="sticky-cta-mobile" aria-label="Acceso al plan">
+  <a href="https://pay.hotmart.com/Y105081242E?off=zct67hul&amp;checkoutMode=10">Ver plan y precio</a>
 </div>
 
 <script>
